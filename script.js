@@ -1,4 +1,4 @@
-```javascript
+
 const title = document.getElementById("title");
 const changeBtn = document.getElementById("changeBtn");
 
@@ -29,4 +29,4 @@ clearBtn.addEventListener("click", function() {
     nameInput.value = "";
     result.textContent = "";
 });
-```
+
